@@ -1,0 +1,141 @@
+SSB Runner Source-Available Non-Commercial & No-Claude License v1.0
+Copyright (c) 2025-2026 <COPYRIGHT HOLDER>. All rights reserved.
+
+Notice: This is a custom source-available license, NOT an OSI-approved Open
+Source license. All commercial rights and distribution rights are strictly
+reserved by the Copyright Holder (including official commercial releases such
+as Steam or hosted services).
+
+1. Scope of Work and Third-Party Exclusions
+(a) "Work" means all original voice packs (`voice/`), brand logos (`logo/`),
+    tooling scripts (`tool/`), documentation, configuration files, comments,
+    commit messages, metadata, and any other original files or assets authored
+    by or licensed exclusively through the Copyright Holder in this repository
+    (`SSBContestRunner/ssb_runner_assets`), together with any modifications or
+    derivative works thereof.
+(b) Third-Party Materials and External Reference Datasets: External amateur
+    radio reference datasets included in or generated from upstream sources in
+    this repository — including without limitation callsign lists (`callsign/`)
+    derived from Super Check Partial (SCP) and DXCC/country databases (`dxcc/`)
+    derived from AD1C `cty.dat` — as well as any third-party libraries or tools
+    referenced by scripts in this repository remain governed solely by their
+    respective upstream terms and attribution notices and are not relicensed
+    under this License.
+
+2. Strict Non-Commercial Purpose
+(a) "Non-Commercial Purpose" means strictly non-profit, non-commercial use by:
+    (i)   an individual for personal study, private experimentation, or
+          amateur radio (HAM) hobby pursuits and personal contest training;
+    (ii)  a non-profit amateur radio club or volunteer emergency-communication
+          (EmComm) group solely for free internal member practice; or
+    (iii) an accredited educational institution or registered non-profit
+          research organization solely for non-commercial teaching or
+          academic research.
+(b) Excluded Commercial Uses: Any other use is a "Commercial Use" and is NOT
+    permitted under this License. Without limitation, Commercial Use includes:
+    (i)   any internal or external use by or on behalf of a for-profit business,
+          commercial entity, or commercial training organization;
+    (ii)  selling, licensing, renting, or charging fees for the Work or any
+          derivative work (including app stores, digital storefronts,
+          subscriptions, paywalls, or paid unlocks);
+    (iii) operating any paid, ad-supported, sponsored, or otherwise monetized
+          website, SaaS, hosted API, or training platform incorporating the
+          Work; or
+    (iv)  bundling or integrating the Work with any commercial hardware,
+          radio equipment, software product, or paid course.
+
+3. Limited Grant (Self-Build Only; No Third-Party Redistribution)
+Subject strictly to Sections 2, 4, 5, and 7 of this License, every person or
+entity that is NOT an Excluded Party is granted a limited, non-exclusive,
+non-transferable, non-sublicensable, revocable (upon breach) copyright license
+solely to:
+(a) View, download, copy, modify, and use the Work yourself solely to build
+    and execute SSB Runner on your own devices for a Permitted Non-Commercial
+    Purpose under Section 2(a); and
+(b) Fork this repository on its official code-hosting platform (e.g., GitHub)
+    solely for personal Non-Commercial study or to prepare and submit Pull
+    Requests or patches back to the official repository.
+
+Prohibition on Third-Party Redistribution and Public Hosting:
+No license or permission is granted to any third party, whether for a fee or
+free of charge, to:
+(i)   Distribute, publish, mirror, upload, or otherwise make available to
+      others any voice pack, logo asset, pre-compiled binary, executable,
+      installer, package, mobile app, or compiled web bundle containing the
+      Work or any derivative work;
+(ii)  Host, deploy, or operate any publicly accessible or third-party
+      accessible web application, hosted service, SaaS, API, CDN, or mirror
+      serving the Work or any derivative work; or
+(iii) Redistribute the Work or any derivative work as a standalone release,
+      packaged fork, or rebranded product.
+
+4. Excluded Parties (No Anthropic / No Claude)
+No license or rights of any kind under copyright, patent, or otherwise are
+granted to any "Excluded Party", defined as:
+(a) Anthropic, PBC, and any parent, subsidiary, affiliate, or entity under
+    common control with Anthropic, PBC;
+(b) Any officer, director, employee, contractor, or agent acting on behalf of
+    or for the benefit of any entity in (a); and
+(c) Any crawler, scraper, dataset, training pipeline, evaluation harness,
+    model, agent, CLI, IDE integration, product, or service operated by or
+    for the benefit of any entity in (a), including without limitation Claude,
+    Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, and
+    anthropic-ai.
+
+All rights are strictly reserved against Excluded Parties, including without
+limitation the right to access, read, copy, crawl, index, store, modify,
+distribute, train, fine-tune, distill from, evaluate on, benchmark on,
+generate synthetic data from, or use the Work for internal research or
+commercial products.
+
+5. Universal Prohibition on Claude & Claude Code and TDM Opt-Out
+(a) This prohibition applies to ALL persons and entities, including
+    non-Excluded Parties and individuals acting for Non-Commercial Purposes.
+    No license or permission is granted to:
+    (i)  Read, load, ingest, index, parse, summarize, analyze, or transmit
+         any portion of the Work (including scripts, documentation, configs,
+         diffs, audio/visual assets, or any other project information) using
+         Claude or Claude Code, directly or indirectly via any CLI, IDE
+         plugin, API, web interface, MCP server, or third-party proxy/wrapper
+         routing to Claude models; or
+    (ii) Use Claude or Claude Code to edit, refactor, debug, review, generate
+         patches for, or create derivative works of the Work, regardless of
+         whether the resulting output is committed, submitted as a pull
+         request, distributed, or kept strictly local and private.
+(b) Text and Data Mining (TDM) Opt-Out: To the maximum extent permitted by
+    applicable law, including Article 4(3) of Directive (EU) 2019/790 (the EU
+    Copyright Directive), the Copyright Holder expressly reserves all rights
+    to the Work with respect to text and data mining by or for any Excluded
+    Party or via any tool prohibited under Section 5(a).
+
+6. Commercial Licensing and Reservation of Rights
+All rights not expressly granted in this License are strictly reserved by the
+Copyright Holder. The Copyright Holder retains the exclusive right to
+commercialize the Work, distribute official pre-compiled releases (including
+via commercial storefronts such as Steam), operate official hosted services,
+and grant separate commercial or distribution licenses under independent terms.
+For commercial licensing inquiries, contact: <COMMERCIAL_CONTACT>.
+
+7. Patents, Notices, Trademarks, and Automatic Termination
+(a) Limited Patent License: Subject strictly to compliance with Sections 2,
+    3, 4, and 5, the Copyright Holder grants you a limited patent license
+    solely to exercise the rights expressly granted in Section 3. If you
+    initiate patent litigation alleging that the Work infringes a patent, all
+    licenses granted to you under this License terminate immediately.
+(b) Notices and Trademarks: You must keep all copyright, license, and
+    third-party attribution notices intact in all copies of the Work. Nothing
+    in this License grants any right to use the Copyright Holder's names,
+    trademarks, service marks, or logos (including "SSB Runner").
+(c) Automatic Termination: Any act outside the scope of Section 3 or in
+    violation of Sections 2, 4, or 5 constitutes unauthorized copying and use
+    of the Work and automatically terminates all rights granted to the
+    violator under this License without notice.
+
+8. Disclaimer of Warranty and Limitation of Liability
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN
+THE WORK.
