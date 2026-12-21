@@ -7,13 +7,28 @@ reserved by the Copyright Holder (including official commercial releases such
 as Steam or hosted services).
 
 1. Scope of Work and Third-Party Exclusions
-(a) "Work" means all original voice packs (`voice/`), brand logos (`logo/`),
-    tooling scripts (`tool/`), documentation, configuration files, comments,
-    commit messages, metadata, and any other original files or assets authored
-    by or licensed exclusively through the Copyright Holder in this repository
-    (`SSBContestRunner/ssb_runner_assets`), together with any modifications or
-    derivative works thereof.
-(b) Third-Party Materials and External Reference Datasets: External amateur
+(a) "Work" means (i) all original brand logos (`logo/`), tooling scripts
+    (`tool/`), documentation, configuration files, comments, commit messages,
+    metadata, and other original files authored by or licensed exclusively
+    through the Copyright Holder in this repository
+    (`SSBContestRunner/ssb_runner_assets`), and (ii) to the maximum extent
+    permitted by applicable law, the curated selection, contest and phonetic
+    vocabulary organization, silence trimming, loudness alignment, transcoding,
+    and compilation of the voice library (`voice/`), together with any
+    modifications or derivative works thereof.
+(b) Synthesized Voice Clips (TTSMaker): The underlying speech clips in
+    `voice/` were synthesized using TTSMaker (`ttsmaker.cn` / `ttsmaker.com`)
+    under its commercial usage terms (a non-exclusive, worldwide, perpetual,
+    irrevocable license permitting personal and commercial use, modification,
+    and distribution). The Copyright Holder does not claim ownership of
+    TTSMaker's underlying voice models, software, or technology, and nothing
+    in this License restricts any non-Excluded Party from independently
+    generating their own speech audio directly via TTSMaker under TTSMaker's
+    own terms. To the fullest extent permitted by applicable law, copying,
+    redistributing, hosting, commercially exploiting, or processing the
+    packaged `voice/` library compiled in this repository remains subject to
+    Sections 2 through 5 of this License.
+(c) Third-Party Materials and External Reference Datasets: External amateur
     radio reference datasets included in or generated from upstream sources in
     this repository — including without limitation callsign lists (`callsign/`)
     derived from Super Check Partial (SCP) and DXCC/country databases (`dxcc/`)
